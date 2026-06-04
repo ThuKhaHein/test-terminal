@@ -1,0 +1,6 @@
+{
+  "name": "Terminal Productivity Dashboard",
+  "description": "A high-performance logistics dashboard for bulk marine terminals tracking vessel turnarounds, operational delays, and gang productivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
